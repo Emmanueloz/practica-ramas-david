@@ -1,2 +1,6 @@
-function saludar() { return 'Hola Mundo'; }
-function validarEmai(email) { return email.includes('@'); }
+function saludar() {
+  return "Hola Mundo";
+}
+function validarEmail(email) {
+  return email.includes("@");
+}
